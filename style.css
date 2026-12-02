@@ -307,3 +307,213 @@ html[data-theme="dark"] .theme-toggle .t-dark { display: block; }
 }
 .entdecken__head { display: flex; flex-direction: column; gap: 10px; }
 .entdecken__btns { display: flex; gap: 32px; flex-wrap: wrap; }
+
+/* =========================================================
+   KABINE (kabine.html)
+   ========================================================= */
+.sitzplan-section { display: flex; flex-direction: column; gap: 64px; }
+.klassen { display: flex; flex-direction: column; gap: 16px; }
+.klassen__box {
+    background: var(--bg-surface);
+    border: 1px solid #dfe3ea;
+    border-radius: 16px;
+    padding: 6px 28px;
+}
+html[data-theme="dark"] .klassen__box, html[data-theme="dark"] .klasse { border-color: var(--border); }
+.klasse {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 22px 0;
+    border-bottom: 1px solid #dfe3ea;
+}
+.klasse:last-child { border-bottom: 0; }
+.klasse__farbe { width: 14px; height: 14px; border-radius: 3px; flex-shrink: 0; }
+.klasse__name { width: 320px; font-family: var(--font-head); font-weight: 700; font-size: 22px; }
+.klasse__info { flex: 1; font-size: 14px; color: var(--muted); }
+.klasse__anzahl { display: flex; align-items: baseline; gap: 4px; }
+.klasse__anzahl b { font-family: var(--font-head); font-weight: 500; font-size: 16px; }
+.klasse__anzahl b.gross { font-size: 20px; }
+.klasse__anzahl small { font-size: 12px; color: var(--muted); }
+.sitzplan { width: 100%; border-radius: 16px; }
+html[data-theme="dark"] .sitzplan { background: #fff; }
+
+/* =========================================================
+   TECHNIK (technik.html)
+   ========================================================= */
+.technik-hero .hero__text { gap: 24px; }
+.technik-hero .btn { align-self: flex-start; }
+
+.flugzeug {
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    aspect-ratio: 1440 / 1600;
+}
+.flugzeug__bild { position: absolute; left: 2.78%; top: 1.25%; width: 94.44%; }
+.flugzeug__lineal { position: absolute; left: 93.06%; top: 3.125%; width: 6.53%; }
+html[data-theme="dark"] .flugzeug__bild { filter: brightness(.9); }
+
+.hotspot {
+    position: absolute;
+    width: 1.39%; /* 20px bei 1440px */
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent);
+    transform: translate(0, 0);
+    transition: background .15s;
+    z-index: 2;
+}
+.hotspot::before { content: ""; position: absolute; inset: -12px; border-radius: 50%; } /* größere Klickfläche */
+.hotspot:hover, .hotspot.aktiv { background: #0e1b2c; }
+
+/* Info-Popups */
+.popup {
+    position: absolute;
+    z-index: 20;
+    width: 360px;
+    padding: 22px;
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, .22);
+}
+.popup.offen { display: flex; }
+.popup__kopf { display: flex; gap: 12px; padding-right: 34px; }
+.popup__infos { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.popup__infos .label { line-height: 1.5; }
+.popup__titel { font-family: var(--font-head); font-weight: 700; font-size: 22px; line-height: 1.5; }
+.popup__zahl { font-family: var(--font-head); font-weight: 700; font-size: 28px; line-height: 1.5; }
+.popup__einheit { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+.popup__bild { width: 96px; height: 96px; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; background: #f6f7f9; flex-shrink: 0; }
+.popup__text { font-size: 15px; line-height: 1.5; color: var(--muted); }
+.popup hr { border: 0; height: 1px; background: var(--border); margin: 4px 0; }
+.popup__mehr { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; letter-spacing: .12em; }
+.popup__liste { font-size: 14px; line-height: 1.5; }
+.popup .tipp { margin-top: 6px; }
+.schliessen {
+    position: absolute;
+    top: 10px; right: 10px;
+    width: 30px; height: 30px;
+    border-radius: 99px;
+    background: var(--bg-page);
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 14px;
+}
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(8, 19, 32, .55);
+    display: none;
+}
+.overlay.offen { display: block; }
+
+/* Geschichte-Fenster */
+.geschichte {
+    position: fixed;
+    z-index: 95;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    width: 790px;
+    max-width: calc(100% - 40px);
+    max-height: calc(100% - 40px);
+    overflow: auto;
+    padding: 16px;
+    display: none;
+    flex-direction: column;
+    gap: 26px;
+    background: var(--bg-surface);
+    border-radius: 12px;
+}
+.geschichte.offen { display: flex; }
+.geschichte__label { font-size: 16px; color: var(--accent); text-transform: uppercase; }
+.geschichte p { font-size: 18px; line-height: 1.5; }
+
+/* Gewicht */
+.gewicht { padding: 88px var(--pad-x) 24px; display: flex; flex-direction: column; gap: 20px; }
+.gewicht__head { width: 540px; max-width: 100%; display: flex; flex-direction: column; gap: 24px; }
+.gewicht__head .h1 { color: var(--text); }
+.balken-wrap { position: relative; margin-top: 4px; }
+.balken {
+    display: flex;
+    height: 72px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+.balken div {
+    display: flex;
+    align-items: center;
+    padding: 0 6px;
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 30px;
+    color: #fff;
+    border-right: 2px solid var(--bg-page);
+}
+.balken div:last-child { border-right: 0; justify-content: flex-end; color: #0e1b2c; }
+.balken__landung {
+    position: absolute;
+    left: 71.5%;
+    top: -18px;
+    transform: translateX(-50%);
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 11px;
+    color: var(--muted);
+    white-space: nowrap;
+}
+.zahlenstrahl { position: relative; height: 24px; font-family: var(--font-mono); font-size: 14px; letter-spacing: .12em; color: var(--muted); }
+.zahlenstrahl span { position: absolute; top: 0; }
+.gewichtkarten { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.gewichtkarte {
+    min-height: 272px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: var(--bg-surface);
+    border-radius: 16px;
+}
+.gewichtkarte i { display: block; width: 28px; height: 10px; }
+.gewichtkarte h3 { font-family: var(--font-mono); font-weight: 400; font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted); }
+.gewichtkarte strong { font-family: var(--font-head); font-size: 40px; line-height: 1.1; }
+.gewichtkarte p { font-size: 18px; line-height: 1.5; color: var(--muted); }
+
+.grenzwerte { padding: 88px var(--pad-x); display: flex; flex-direction: column; gap: 20px; }
+.grenzwert {
+    margin: 0 10px;
+    padding: 0 0 10px;
+    border-top: 1px solid var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-align: center;
+}
+.grenzwert h3 { margin-top: 10px; font-family: var(--font-mono); font-weight: 400; font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted); }
+.grenzwert strong { font-family: var(--font-head); font-size: 28px; line-height: 1.5; letter-spacing: .12em; }
+.grenzwert p { font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted); }
+.grenzwerte .tipp { padding: 16px 120px; justify-content: center; gap: 20px; }
+
+.leistung { padding: 88px var(--pad-x) 96px; display: flex; flex-direction: column; gap: 20px; }
+.leistung .h1 { color: var(--text); margin-top: 24px; margin-bottom: 35px; }
+.kennzahlen { display: flex; gap: 20px; }
+.kennzahl {
+    flex: 1;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+.kennzahl strong { font-family: var(--font-head); font-size: 36px; }
+.kennzahl p { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted); }

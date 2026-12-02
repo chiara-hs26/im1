@@ -59,6 +59,300 @@
     </div>
 </div>
 <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero technik-hero">
+        <div class="hero__text">
+            <p class="label">Technik</p>
+            <h1 class="h1">Einmal vom Cockpit bis zum Heck.</h1>
+            <p class="intro">Scroll nach unten und fahr der Triple Seven entlang. Fahr mit der Maus über einen roten Punkt oder tippe ihn an, dann erfährst du mehr über die Technik.</p>
+            <a href="#" class="btn btn--primary" data-geschichte>Geschichte →</a>
+        </div>
+    </section>
+    <!-- ===== FLUGZEUG MIT ROTEN PUNKTEN ===== -->
+    <section class="flugzeug">
+        <img src="img/flugzeug.svg" alt="Boeing 777 von oben" class="flugzeug__bild">
+        <img src="img/lineal.svg" alt="Lineal 0 bis 73,9 m" class="flugzeug__lineal">
+
+        <button class="hotspot" style="left:49.31%; top:6.875%"  data-popup="popup-1" aria-label="Punkt 1: Cockpit"></button>
+        <button class="hotspot" style="left:49.31%; top:23.125%" data-popup="popup-2" aria-label="Punkt 2: Kabine"></button>
+        <button class="hotspot" style="left:62.78%; top:45.625%" data-popup="popup-3" aria-label="Punkt 3: Triebwerk"></button>
+        <button class="hotspot" style="left:49.31%; top:51.25%"  data-popup="popup-4" aria-label="Punkt 4: Fahrwerk"></button>
+        <button class="hotspot" style="left:61.39%; top:58.75%"  data-popup="popup-5" aria-label="Punkt 5: Tanks"></button>
+        <button class="hotspot" style="left:7.64%;  top:68.125%" data-popup="popup-6" aria-label="Punkt 6: Flügel"></button>
+        <button class="hotspot" style="left:49.31%; top:80.625%" data-popup="popup-7" aria-label="Punkt 7: Rumpf"></button>
+        <button class="hotspot" style="left:49.31%; top:89.375%" data-popup="popup-8" aria-label="Punkt 8: Leitwerk"></button>
+        <!-- Popup 1 -->
+        <div class="popup" id="popup-1">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 1</p>
+                    <h3 class="popup__titel">Cockpit</h3>
+                    <p class="popup__zahl">3</p>
+                    <p class="popup__einheit">Pilot:innen</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-1.svg" alt=""></div>
+            </div>
+            <p class="popup__text">Ganz vorne sitzen die Pilot:innen. In der Kabine arbeiten 11 bis 13 Flugbegleiter:innen.</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Die B777 war das erste Boeing-Verkehrsflugzeug mit Fly-by-Wire: Die Steuerbefehle gehen elektronisch zu den Rudern.</p>
+            <p class="popup__liste">• Auf langen Flügen wechseln sich die Pilot:innen ab, darum sind es drei statt zwei.</p>
+            <div class="tipp">
+                <span class="badge">CREW-TIPP</span>
+                <p>Ab dem Rollen, beim Start und spätestens unter 10’000 Fuss (rund 3’000 m) vor der Landung gilt das „Sterile Cockpit“: Die Pilot:innen müssen sich voll konzentrieren und dürfen nur bei sicherheitsrelevanten Dingen gestört werden.</p>
+            </div>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+        <!-- Popup 2 -->
+        <div class="popup" id="popup-2">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 2</p>
+                    <h3 class="popup__titel">Kabine</h3>
+                    <p class="popup__zahl">320</p>
+                    <p class="popup__einheit">Sitzplätze</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-2.svg" alt=""></div>
+            </div>
+            <p class="popup__text">8 First, 62 Business, 24 Premium-Economy und 226 Economy</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Die Kabine ist innen etwas 5,9 m breit. Nebst den Sitzplätzen gibt es jeweil vier Galleys (ist die bezeichnung für Küchen). Die Galleys haben mehrer Öfen, mind. 2 Kaffemaschine, Kühlfächer und Plätze für die Trolley.</p>
+            <p class="popup__liste">• Die Kabine entspricht auf der Reiseflughöhe etwas 2’400 m über Meer. Die Luft ist sehr trocken, deswegen sollen Passagiere und die Crew viel trinken.<br>• 10 Türen, alle mit Notfallrutschen. Im Notfall kann damit innerhalb von 90 Sekunden evakuiert werden, das ist die Vorgabe für die Zulassung.</p>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+
+        <!-- Popup 3 -->
+        <div class="popup" id="popup-3">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 3</p>
+                    <h3 class="popup__titel">Triebwerk GE90-115BL</h3>
+                    <p class="popup__zahl">52’300 kg</p>
+                    <p class="popup__einheit">Schub pro Triebwerk</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-3.svg" alt=""></div>
+            </div>
+            <p class="popup__text">So stark wie das Gewicht von rund 35 Autos. Die stärksten Strahltriebwerke im Linienbetrieb.</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Der grosse Fan vorne hat einen Durchmesser von etwa 3,25 m.</p>
+            <p class="popup__liste">• Der meiste Schub entsteht nicht im heissen Kern, sondern durch die Luft, die der Fan aussen vorbeidrückt.</p>
+            <div class="tipp">
+                <span class="badge">WUSSTEST DU?</span>
+                <p>Ein GE90 ist so dick wie der Rumpf einer kleinen Passagiermaschine.</p>
+            </div>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+
+        <!-- Popup 4 -->
+        <div class="popup" id="popup-4">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 4</p>
+                    <h3 class="popup__titel">Fahrwerk</h3>
+                    <p class="popup__zahl">351’530 kg</p>
+                    <p class="popup__einheit">Max. Startgewicht</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-4.svg" alt=""></div>
+            </div>
+            <p class="popup__text">So schwer darf sie abheben, etwa wie 250 Autos. Landen darf sie mit höchstens 251’290 kg.</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Die zwei Hauptfahrwerke haben je sechs Räder, vorne kommen zwei dazu: 14 Räder insgesamt.</p>
+            <p class="popup__liste">• So verteilt sich das grosse Gewicht gut auf die Piste.</p>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+
+        <!-- Popup 5 -->
+        <div class="popup" id="popup-5">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 5</p>
+                    <h3 class="popup__titel">Tanks</h3>
+                    <p class="popup__zahl">181’000 l</p>
+                    <p class="popup__einheit">Treibstoff, ca.</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-5.svg" alt=""></div>
+            </div>
+            <p class="popup__text">Der Treibstoff steckt vor allem in den Flügeln. Ein voller Tank füllt ein Schwimmbecken von 10 × 6 × 3 m.</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Damit schafft die B777-300ER bis zu 13’650 km, zum Beispiel Zürich–Singapur ohne Zwischenstopp.</p>
+            <p class="popup__liste">• Weil sie leichter landen muss als sie startet, ist ein grosser Teil davon bei der Landung verbraucht.</p>
+            <div class="tipp">
+                <span class="badge">CREW-TIPP</span>
+                <p>Auf einem langen Flug verbraucht sie rund 100 Tonnen Treibstoff.</p>
+            </div>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+
+        <!-- Popup 6 -->
+        <div class="popup" id="popup-6">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 6</p>
+                    <h3 class="popup__titel">Flügel</h3>
+                    <p class="popup__zahl">64,8 m</p>
+                    <p class="popup__einheit">Spannweite</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-6.svg" alt=""></div>
+            </div>
+            <p class="popup__text">Von Spitze zu Spitze ist die 777 fast so breit, wie sie lang ist.</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Die 300ER hat schräg nach hinten gezogene Flügelspitzen (Raked Wingtips). Sie senken den Luftwiderstand und sparen Treibstoff.</p>
+            <p class="popup__liste">• An Flughäfen braucht sie darum besonders breite Standplätze.</p>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+
+        <!-- Popup 7 -->
+        <div class="popup" id="popup-7">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 7</p>
+                    <h3 class="popup__titel">Rumpf</h3>
+                    <p class="popup__zahl">73,9 m</p>
+                    <p class="popup__einheit">Länge</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-7.svg" alt=""></div>
+            </div>
+            <p class="popup__text">Die 300ER ist die lange Version der 777, länger als ein Fussballfeld breit ist.</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Der Rumpf ist rund, weil eine runde Röhre dem Druck in der Kabine am besten standhält.</p>
+            <p class="popup__liste">• Unten im Rumpf liegt der Frachtraum für Koffer und Fracht.</p>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+
+        <!-- Popup 8 -->
+        <div class="popup" id="popup-8">
+            <div class="popup__kopf">
+                <div class="popup__infos">
+                    <p class="label">Punkt 8</p>
+                    <h3 class="popup__titel">Leitwerk</h3>
+                    <p class="popup__zahl">18,5 m</p>
+                    <p class="popup__einheit">Höhe</p>
+                </div>
+                <div class="popup__bild"><img src="img/popup-8.svg" alt=""></div>
+            </div>
+            <p class="popup__text">Vom Boden bis zur Spitze des Seitenleitwerks: so hoch wie ein 6-stöckiges Haus.</p>
+            <hr>
+            <p class="popup__mehr">MEHR TECHNIK</p>
+            <p class="popup__liste">• Ganz hinten im Heck sitzt eine kleine Hilfsturbine (APU). Sie liefert am Boden Strom und Klimaanlage.</p>
+            <p class="popup__liste">• Seiten- und Höhenleitwerk halten das Flugzeug stabil in der Luft.</p>
+            <div class="tipp">
+                <span class="badge">FUN FACT</span>
+                <p>Viele SWISS-Flugzeuge tragen einen Ortsnamen. Die HB-JNK heisst „Luzern“.</p>
+            </div>
+            <button class="schliessen" aria-label="Schliessen">✕</button>
+        </div>
+    </section>
+
+    <!-- ===== GEWICHT ===== -->
+    <section class="gewicht">
+        <div class="gewicht__head">
+            <p class="label">Gewicht</p>
+            <h2 class="h1">Von leer bis vollbeladen.</h2>
+            <p class="intro">So setzt sich das Gewicht der Triple Seven zusammen, wenn sie mit dem höchsten erlaubten Gewicht startet.</p>
+        </div>
+
+        <div class="balken-wrap">
+            <span class="balken__landung">max. Landung 251,3 t</span>
+            <div class="balken">
+                <div style="flex: 167.8; background: #3a4e6a">167,8 t</div>
+                <div style="flex: 32;    background: var(--accent)">32 t</div>
+                <div style="flex: 38;    background: var(--gold)">38 t</div>
+                <div style="flex: 114;   background: var(--gold)">114 t</div>
+            </div>
+        </div>
+        <div class="zahlenstrahl">
+            <span style="left: 0">0 t</span>
+            <span style="left: 28.45%">100 t</span>
+            <span style="left: 56.9%">200 t</span>
+            <span style="left: 85.35%">300 t</span>
+            <span style="right: 0">351,5 t</span>
+        </div>
+
+        <div class="gewichtkarten">
+            <div class="gewichtkarte">
+                <i style="background: #3a4e6a"></i>
+                <h3>LEERGEWICHT</h3>
+                <strong>167,8 t</strong>
+                <p>Das Flugzeug mit Sitzen, Küchen und Crew-Ausrüstung, aber ohne Passagiere, Fracht und Treibstoff. Etwa so schwer wie 120 Autos.</p>
+            </div>
+            <div class="gewichtkarte">
+                <i style="background: var(--accent)"></i>
+                <h3>PASSAGIERE &amp; GEPÄCK</h3>
+                <strong>32 t</strong>
+                <p>320 Passagiere à rund 100 kg mit Koffer und Handgepäck.</p>
+            </div>
+            <div class="gewichtkarte">
+                <i style="background: var(--gold)"></i>
+                <h3>FRACHT</h3>
+                <strong>38 t</strong>
+                <p>Im Bauch unter der Kabine: Post, Paket, frische Lebensmittel. Zusammen mit den Passagieren sind das ≈ 70 t Beladung.</p>
+            </div>
+            <div class="gewichtkarte">
+                <i style="background: #6e5630"></i>
+                <h3>TREIBSTOFF</h3>
+                <strong>114 t</strong>
+                <p>Der Rest bis zum Startgewicht. Voll getankt wären es sogar ≈145 t, dann muss aber weniger Fracht mit.</p>
+            </div>
+        </div>
+    </section>
+    <!-- ===== GRENZWERTE ===== -->
+    <section class="grenzwerte">
+        <div class="grenzwert">
+            <h3>MAX. STARTGEWICHT</h3>
+            <strong>351’530 kg</strong>
+            <p>etwa 250 Autos</p>
+        </div>
+        <div class="grenzwert">
+            <h3>MAX. LANDEGWICHT</h3>
+            <strong>251’290 kg</strong>
+            <p>den Rest verbraucht es unterwegs</p>
+        </div>
+        <div class="grenzwert">
+            <h3>MAX. OHNE TREIBSTOFF</h3>
+            <strong>237’680 kg</strong>
+            <p>leer + Passagiere + Fracht</p>
+        </div>
+        <div class="tipp">
+            <span class="badge">CREW-TIPP</span>
+            <p>Vor jedem Flug rechnet das Team am Boden genau aus, wie schwer das Flugzeug ist und wo die Fracht liegt, damit es im Gleichgewicht bleibt.</p>
+        </div>
+    </section>
+
+    <!-- ===== LEISTUNG ===== -->
+    <section class="leistung">
+        <div>
+            <p class="label" style="text-transform:none">Leistung</p>
+            <h2 class="h1">Schnell, hoch und weit</h2>
+        </div>
+        <div class="kennzahlen">
+            <div class="kennzahl">
+                <strong>945 km/h</strong>
+                <p>Höchstgeschwindigkeit<br><br>Fast so schnell wie der Schall.</p>
+            </div>
+            <div class="kennzahl">
+                <strong>13’100 m</strong>
+                <p>Reiseflughöhe<br><br>Gut eineinhalbmal so hoch wie Mount Everes.</p>
+            </div>
+            <div class="kennzahl">
+                <strong>13’650 km</strong>
+                <p>Reichweite<br><br>Zürich bis Singapur ohne Zwischenstopp.</p>
+            </div>
+        </div>
+    </section>
+    <!-- ===== GESCHICHTE (Fenster, öffnet über den Button oben) ===== -->
+    <div class="overlay"></div>
+    <div class="geschichte">
+        <p class="geschichte__label">Geschichte</p>
+        <h2 class="h2">Gebaut für die Airlines, geliebt von Crews</h2>
+        <p>Als Boeing Ende der 1980er-Jahre die 777 plante, sassen zum ersten Mal die Airlines selbst mit am Tisch. Sie wünschten sich ein Flugzeug, das gross genug für die Langstrecke ist, aber nur zwei Triebwerke braucht. Das spart Treibstoff und Wartung. Heraus kam das erste Verkehrsflugzeug, das komplett am Computer entworfen wurde.<br><br>Im Januar 2016 landete die erste Boeing 777-300ER der SWISS in Zürich. Einen Monat lang flog sie zuerst auf der Kurzstrecke, damit sich Crews und Technik an sie gewöhnen konnten. Ab Februar war sie dann auf der Langstrecke unterwegs. Heute hat die SWISS 12 Maschinen dieses Typs im Einsatz, und sie ist das grösste Flugzeug der Flotte.<br><br>Für die Passagiere bedeutet das eine breite, helle Kabine. Für uns als Crew bedeutet es grosse Galleys und einen versteckten Ruheraum über der Kabine. Gebaut wurde die 777 also für die Airlines. Geliebt wird sie von allen, die in ihr arbeiten.</p>
+        <button class="schliessen" aria-label="Schliessen">✕</button>
+    </div>
 
 </main>
 <!-- ===== FOOTER ===== -->
