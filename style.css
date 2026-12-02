@@ -35,19 +35,20 @@ html[data-theme="dark"] {
 }
 
 /*------------2. Grundlagen -------*/
-*{ box-sizing: border-box; margin: 0; padding 0;}
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
+html { scroll-behavior: smooth; }
 body {
     font-family: var(--font-text);
-    color: var (--text);
+    color: var(--text);
     background: var(--bg-page);
     padding-top: 110px; /*Platz für die fixe Navigation */
     -webkit-font-smoothing: antialiased;
 }
 
 img {display: block; max-width: 100%; }
-a {color: inherit; text decoration: none; }
-button {font: inherit; border; 0; background: none; cursor; pointer: color: inherit; }
+a {color: inherit; text-decoration: none; }
+button {font: inherit; border: 0; background: none; cursor: pointer; color: inherit; }
 
 /* ------------3. Textstile--------------*/
 .label {
@@ -60,8 +61,8 @@ button {font: inherit; border; 0; background: none; cursor; pointer: color: inhe
 }
 
 .h1 {
-    font-family: var (--font-head);
-    font_weight: 700;
+    font-family: var(--font-head);
+    font-weight: 700;
     font-size: 64px;
     line-height: 1.1;
 }
@@ -85,7 +86,7 @@ button {font: inherit; border; 0; background: none; cursor; pointer: color: inhe
     justify-content: center;
     gap: 4px;
     padding: 12px 24px;
-    broder-radius: 999px;
+    border-radius: 999px;
     font-family: var(--font-text);
     font-weight: 700;
     font-size: 16px;
@@ -244,3 +245,65 @@ html[data-theme="dark"] .theme-toggle .t-dark { display: block; }
 .hero__text .h1, .hero__text .h2 { color: #f6f7f9; }
 
 .section { padding: 96px var(--pad-x); }
+
+/* =========================================================
+   STARTSEITE (startseite.html)
+   ========================================================= */
+.home-hero .hero__text { width: 635px; flex-shrink: 0; }
+.b777 {
+    font-family: var(--font-head);
+    font-weight: 700;
+    font-size: 200px;
+    line-height: .8;
+    letter-spacing: -0.05em;
+    color: transparent;
+    -webkit-text-stroke: 3px #fff;
+    padding: 0 0 0 3px;
+}
+.home-hero__img { width: 529px; height: 591px; object-fit: cover; flex-shrink: 1; min-width: 0;
+}
+.steckbrief-wrap { display: flex; gap: 72px; align-items: center; }
+.steckbrief-head { width: 487px; flex-shrink: 0; display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.steckbrief-head .h1 { color: var(--text); }
+.steckbrief-head .tipp { width: 387px; gap: 32px; }
+.steckbrief {
+    flex: 1;
+    height: 626px;
+    padding: 20px;
+    background: var(--bg-surface);
+    border-radius: 18px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-content: space-between;
+}
+/* =========================================================
+   Steckbrief (startseite.html)
+   ========================================================= */
+.steckbrief dt {
+    font-family: var(--font-mono);
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: 0.12em;
+    color: var(--muted);
+    height: 56px;
+}
+.steckbrief dd {
+    font-family: var(--font-head);
+    font-size: 40px;
+    line-height: 1.1;
+    text-align: right;
+    height: 56px;
+}
+/* =========================================================
+   Entdecken/Weiter (startseite.html)
+   ========================================================= */
+.entdecken {
+    background: var(--bg-surface);
+    padding: 64px var(--pad-x);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 48px;
+}
+.entdecken__head { display: flex; flex-direction: column; gap: 10px; }
+.entdecken__btns { display: flex; gap: 32px; flex-wrap: wrap; }
