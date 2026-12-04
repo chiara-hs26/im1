@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial scale=1.0">
-    <title>Start · B777 Crew Notes</title>
-    */ Schriften aus Figma: Space Grotesk, Inter, JetBrains Mono/*
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinationen · B777 Crew Notes</title>
+    <!-- Schriften aus Figma: Space Grotesk, Inter, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" herf="css/style.css">
-    <script src="js/script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
     <!------Navigation-------->
 <body>
@@ -60,7 +60,103 @@
 </div>
 
 <main>
+    <!-- Flugzeug-Icon (wird unten mehrmals mit <use> wiederverwendet) -->
+    <svg style="display:none">
+        <symbol id="flieger" viewBox="0 0 13 14"><path d="M11.6435 8.97184C12.0881 9.11097 12.54 8.77884 12.54 8.31298C12.54 8.0751 12.4175 7.85397 12.2159 7.72777L9.9 6.27841C8.25755 5.25049 7.26 3.4494 7.26 1.51181V0.991327C7.26 0.728411 7.1557 0.476263 6.97004 0.290353C6.78438 0.104443 6.53256 0 6.27 0C6.00744 0 5.75563 0.104443 5.56996 0.290353C5.3843 0.476263 5.28 0.728411 5.28 0.991327V1.51181C5.28 3.4494 4.28245 5.25049 2.64 6.27841L0.324121 7.72777C0.122472 7.85397 0 8.0751 0 8.31298C0 8.77884 0.451937 9.11097 0.896538 8.97184L2.74262 8.39417C4.00093 8.00042 5.28 8.94041 5.28 10.2589V10.4096C5.28 10.9293 5.03552 11.4186 4.62 11.7307L4.1769 12.0635C4.04035 12.166 3.96 12.3268 3.96 12.4976C3.96 12.8584 4.30541 13.1189 4.6523 13.0196L5.8601 12.6741C6.12799 12.5974 6.41201 12.5974 6.6799 12.6741L7.88771 13.0196C8.23459 13.1189 8.58 12.8584 8.58 12.4976C8.58 12.3268 8.49965 12.166 8.3631 12.0635L7.92 11.7307C7.50449 11.4187 7.26 10.9293 7.26 10.4096V10.2589C7.26 8.94041 8.53907 8.00042 9.79738 8.39417L11.6435 8.97184Z"/></symbol>
+    </svg>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero__text" style="width:708px">
+            <p class="label">Destinationen</p>
+            <h1 class="h1">Von Zürich in die Welt.</h1>
+            <p class="intro">Die B777-300ER fliegt die längsten Strecken der SWISS an.</p>
+        </div>
+    </section>
+            <!-- ===== BOARDKARTEN ===== -->
+            <section class="karten-section">
+                <div class="boardkarten">
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 180</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> BKK</p>
+                            <p class="boardkarte__ziel">Bangkok · ca. 11h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 1A</div>
+                    </div>
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 176</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> SIN</p>
+                            <p class="boardkarte__ziel">Singapur · ca. 12h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 1D</div>
+                    </div>
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 138</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> HKG</p>
+                            <p class="boardkarte__ziel">Hongkong · ca. 11h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 1G</div>
+                    </div>
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 160</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> NRT</p>
+                            <p class="boardkarte__ziel">Tokio · ca. 13h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 1K</div>
+                    </div>
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 40</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> LAX</p>
+                            <p class="boardkarte__ziel">Los Angeles · ca. 12h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 2A</div>
+                    </div>
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 38</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> SFO</p>
+                            <p class="boardkarte__ziel">San Francisco · ca. 12h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 2D</div>
+                    </div>
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 64</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> MIA</p>
+                            <p class="boardkarte__ziel">Miami · ca. 11h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 2G</div>
+                    </div>
+                    <div class="boardkarte">
+                        <div class="boardkarte__info">
+                            <p class="boardkarte__flug">LX 92</p>
+                            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> GRU</p>
+                            <p class="boardkarte__ziel">São Paulo · ca. 11h</p>
+                        </div>
+                        <div class="boardkarte__seat">Seat 2K</div>
+                    </div>
+                </div>
+            </section>
+            <!-- ===== WELTKARTE ===== -->
+            <section class="weltkarte">
+                <img src="img/weltkarte-routen.png" alt="Weltkarte mit allen Routen ab Zürich">
+            </section>
 
+            <!-- ===== CREW-TIPPS ===== -->
+            <section class="crew-tipps">
+                <div class="tipp">
+                    <span class="badge">CREW-TIPP</span>
+                    <p>Die Flugnummer für den Hinflug ist immer eine gerade Zahl. Der Rückflug hat immer die nächsthöhere Zahl. Also Hinflug +1. Die ist immer ungerade.<br><br><span class="mono" style="font-size:14px">Beispiel:</span><br><br><span class="mono">LX 180: ZRH - BKK<br>LX 181: BKK-ZRH</span></p>
+                </div>
+                <div class="tipp">
+                    <span class="badge">CREW-TIPP</span>
+                    <p>SWISS passt ihr Streckennetz zweimal im Jahr an, mit einem Sommer- und einem Winterflugplan. Mit den Zielen ändert sich auch, welches Flugzeug wo eingesetzt wird. So kann es vorkommen, dass man zum Beispiel mit der «Triple Seven», nach Chicago fliegt.</p>
+                </div>
+            </section>
 </main>
 <!-- ===== FOOTER ===== -->
 <footer class="footer">

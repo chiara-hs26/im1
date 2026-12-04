@@ -1,0 +1,7 @@
+<svg width="52" height="28" viewBox="0 0 52 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="Toggle-Dark">
+    <rect id="Track" x="0.5" y="0.5" width="51" height="27" rx="13.5" fill="#1F2937" stroke="#374151"/>
+    <circle id="Knob" cx="38" cy="14" r="11" fill="#FFFFFF"/>
+    <path id="Moon" transform="translate(31.4 7.2) scale(0.55)" d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="#C1272D"/>
+  </g>
+</svg>

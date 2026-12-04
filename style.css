@@ -116,7 +116,7 @@ button {font: inherit; border: 0; background: none; cursor: pointer; color: inhe
     padding: 10px;
     background: var(--gold);
     color: #ffffff;
-    border: 6px;
+    border-radius: 6px;
     font-family: var(--font-mono);
     font-size: 12px;
 }
@@ -335,29 +335,30 @@ html[data-theme="dark"] .klassen__box, html[data-theme="dark"] .klasse { border-
 .klasse__anzahl b { font-family: var(--font-head); font-weight: 500; font-size: 16px; }
 .klasse__anzahl b.gross { font-size: 20px; }
 .klasse__anzahl small { font-size: 12px; color: var(--muted); }
-.sitzplan { width: 100%; border-radius: 16px; }
+.sitzplan { width: 1200px; max-width: 100%; align-self: center; border-radius: 16px; }
 html[data-theme="dark"] .sitzplan { background: #fff; }
 
 /* =========================================================
    TECHNIK (technik.html)
    ========================================================= */
+.kabine-hero .hero__text { width: 100%; }
 .technik-hero .hero__text { gap: 24px; }
 .technik-hero .btn { align-self: flex-start; }
 
 .flugzeug {
     position: relative;
     width: 100%;
-    max-width: 1440px;
+    max-width: 1512px;
     margin: 0 auto;
-    aspect-ratio: 1440 / 1600;
+    aspect-ratio: 1512 / 1600;
 }
-.flugzeug__bild { position: absolute; left: 2.78%; top: 1.25%; width: 94.44%; }
-.flugzeug__lineal { position: absolute; left: 93.06%; top: 3.125%; width: 6.53%; }
+.flugzeug__bild { position: absolute; left: 2.65%; top: 1.25%; width: 89.95%; }
+.flugzeug__lineal { position: absolute; left: 90.48%; top: 3.125%; width: 6.22%; }
 html[data-theme="dark"] .flugzeug__bild { filter: brightness(.9); }
 
 .hotspot {
     position: absolute;
-    width: 1.39%; /* 20px bei 1440px */
+    width: 1.32%; /* 20px bei 1512px */
     aspect-ratio: 1;
     border-radius: 50%;
     background: var(--accent);
@@ -516,4 +517,506 @@ html[data-theme="dark"] .flugzeug__bild { filter: brightness(.9); }
     border-radius: 16px;
 }
 .kennzahl strong { font-family: var(--font-head); font-size: 36px; }
-.kennzahl p { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted); }
+.kennzahl p { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted);
+}
+/* =========================================================
+DESTINATIONEN (destinationen.html)
+========================================================= */
+.karten-section { padding: 96px 88px 56px; }
+.boardkarten { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1264px; }
+.boardkarte {
+    display: flex;
+    height: 136px;
+    background: var(--bg-surface);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform .2s;
+}
+.boardkarte:hover { transform: translateY(-3px); }
+.boardkarte__info { flex: 1; padding: 24px; display: flex; flex-direction: column; gap: 8px; white-space: nowrap; }
+.boardkarte__flug { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: var(--muted); }
+.route { display: flex; align-items: center; gap: 12px; font-family: var(--font-head); font-weight: 700; font-size: 32px; line-height: 1.28; }
+.flieger { width: 25px; height: 27px; transform: rotate(90deg); fill: var(--accent); flex-shrink: 0; }
+.boardkarte__ziel { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.boardkarte__seat {
+    width: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background: var(--accent);
+    border-left: 1px dashed #fff;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 14px;
+    color: #fff;
+    text-align: center;
+}
+.weltkarte { padding: 0 var(--pad-x); display: flex; justify-content: center; }
+.weltkarte img { width: 934px; border-radius: 12px; }
+.crew-tipps { padding: 69px 20px 96px; display: flex; justify-content: center; align-items: center; gap: 32px; }
+.crew-tipps .tipp { width: 480px; }
+.mono { font-family: var(--font-mono);
+}
+/* =========================================================
+   KONTAKT + DANKE (kontakt.html, danke.html)
+   ========================================================= */
+.kontakt-hero { min-height: 787px; }
+.kontakt-hero .h1 { color: #f6f7f9; }
+.formular { display: flex; flex-direction: column; gap: 26px; }
+.formular input, .formular textarea {
+    width: 100%;
+    padding: 10px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--bg-surface);
+    color: var(--text);
+    font-family: var(--font-text);
+    font-size: 18px;
+    line-height: 1.5;
+    outline: none;
+}
+.formular textarea { height: 120px; resize: none; }
+.formular input::placeholder, .formular textarea::placeholder { color: var(--muted); }
+.formular input:focus, .formular textarea:focus { box-shadow: 0 0 0 2px var(--accent); }
+.formular .btn { align-self: flex-start; margin-top: -2px; }
+.kontakt-bild { width: 560px; height: 420px; object-fit: cover; border-radius: 16px; min-width: 0; flex-shrink: 1;
+}
+/* =========================================================
+   IMPRESSUM (impressum.html)
+   ========================================================= */
+.impressum-hero { background: var(--bg-dark); padding: 96px var(--pad-x) 0; height: 155px; }
+.impressum-hero .label { text-transform: none; }
+.impressum { max-width: 1260px; margin: 0 auto; padding: 20px; }
+.impressum h3 {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.5;
+    letter-spacing: .12em;
+    color: var(--accent);
+    margin-top: 21px;
+}
+.impressum h3:first-child { margin-top: 0; }
+.impressum p { font-size: 18px; line-height: 1.5; }
+
+/* =========================================================
+   ÜBER MICH (ueber-mich.html)
+   ========================================================= */
+.um-label { font-family: var(--font-mono); font-weight: 700; font-size: 11px; color: var(--accent); text-transform: uppercase; }
+.um-label--gold { color: #e3c58e; }
+.um-h2 { font-family: var(--font-head); font-weight: 700; font-size: 40px; line-height: 1.28; }
+.um-intro { font-size: 17px; line-height: 1.6; color: var(--muted); }
+
+/* Hero */
+.um-hero {
+  background: var(--bg-dark);
+  padding: 50px var(--pad-x) 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ueber-mich { --pad-x: 126px; }
+.um-hero__text { width: 630px; }
+.um-hero h1 { margin-top: 14px; font-family: var(--font-head); font-weight: 700; font-size: 56px; line-height: 1.27; color: #fff; }
+.um-hero h1 span { color: #ff5a6b; }
+.um-hero__text > p:not(.um-label) { margin-top: 18px; font-size: 17px; line-height: 1.6; color: #b9c4d2; max-width: 588px; }
+.um-hero__btns { margin-top: 26px; display: flex; gap: 14px; }
+.um-hero__btns .btn { font-size: 14px; padding: 12px 26px; }
+.btn--ghost { color: #fff; border: 1px solid var(--muted); }
+
+.portrait { position: relative; width: 395px; height: 452px; flex-shrink: 0; }
+.portrait__bild {
+  position: absolute;
+  right: 0; top: 0;
+  width: 357px; height: 426px;
+  border: 4px solid #1b2d44;
+  border-radius: 170px 170px 16px 16px;
+  overflow: hidden;
+}
+.portrait__bild img { width: 100%; height: 100%; object-fit: cover; }
+.pass {
+  position: absolute;
+  left: -18px; bottom: 0;
+  width: 263px; height: 96px;
+  display: flex;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  color: #0e1b2c;
+}
+.pass__info { flex: 1; padding: 12px 14px; }
+.pass__route { display: flex; align-items: center; gap: 8px; font-family: var(--font-head); font-weight: 700; font-size: 22px; }
+.pass__route svg { width: 13px; height: 14px; fill: #c8192b; }
+.pass__spalten { margin-top: 6px; display: flex; justify-content: space-between; padding-right: 6px; }
+.pass__spalten small { display: block; font-family: var(--font-mono); font-size: 10px; color: #6b7684; }
+.pass__spalten b { font-family: var(--font-mono); font-size: 12px; }
+.pass__abriss {
+  width: 64px;
+  background: #c8192b;
+  border-left: 2px dashed #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.pass__abriss small { font-family: var(--font-mono); font-size: 10px; }
+.pass__abriss b { font-family: var(--font-head); font-size: 20px; }
+
+/* Stats */
+.stats { padding: 0 var(--pad-x); margin-top: -36px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; position: relative; }
+.stat {
+  height: 104px;
+  padding: 14px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.stat b { font-family: var(--font-head); font-size: 34px; }
+.stat b small { font-size: 16px; color: var(--accent); }
+.stat span { font-size: 13px; color: var(--muted); }
+
+/* Geschichte */
+.story { padding: 90px 44px 70px var(--pad-x); display: flex; justify-content: space-between; gap: 40px; } /* Bilder ragen in Figma bis 44px vor den Rand */
+.story__text { width: 641px; }
+.story .um-h2 { margin-top: 10px; }
+.story__lead { margin-top: 14px; font-family: var(--font-head); font-weight: 700; font-size: 22px; line-height: 1.3; max-width: 546px; }
+.story__text > p.um-intro { margin-top: 18px; }
+.um-tipp {
+  margin-top: 26px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  background: var(--tipp);
+  border: 1px dashed var(--gold);
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.25;
+}
+.um-tipp span {
+  flex-shrink: 0;
+  padding: 3px 12px;
+  border-radius: 10px;
+  background: var(--gold);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+.sprachen { margin-top: 26px; }
+.sprachen .um-label { color: var(--muted); }
+.sprachen ul { margin-top: 10px; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.sprachen li {
+  height: 36px;
+  padding: 0 14px 0 5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-surface);
+  border: 1px solid var(--bg-page);
+  border-radius: 18px;
+  font-size: 13px;
+}
+.sprachen li i {
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--text);
+  color: var(--bg-surface);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-style: normal;
+  font-size: 10px;
+}
+.sprachen li.wenig { border-style: dashed; border-color: var(--border); color: var(--muted); }
+.sprachen li.wenig i { background: var(--muted); }
+.story__bilder { display: flex; gap: 18px; align-items: flex-start; }
+.story__bilder img { width: 311px; height: 380px; object-fit: cover; border-radius: 12px; }
+.story__bilder img:last-child { width: 296px; height: 392px; margin-top: 96px; }
+
+/* Arbeitstag */
+.flightday { padding: 60px var(--pad-x) 90px; }
+.flightday .um-h2 { margin-top: 10px; }
+.flightday .um-intro { margin-top: 18px; max-width: 725px; }
+.fd-karte {
+  margin-top: 36px;
+  padding: 28px 28px 34px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.fd-route { display: flex; align-items: center; gap: 14px; font-family: var(--font-head); font-weight: 700; font-size: 20px; }
+.fd-route i { flex: 1; border-top: 2px dashed #b9c4d2; }
+.fd-route svg { width: 22px; height: 21px; fill: var(--accent); transform: rotate(90deg); }
+.fd-schritte { margin-top: 26px; list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); gap: 15px; }
+.fd-schritte li { border-top: 3px solid var(--text); padding-top: 12px; }
+.fd-schritte li:last-child { border-color: var(--accent); }
+.fd-schritte small { font-family: var(--font-mono); font-weight: 700; font-size: 12px; color: var(--accent); }
+.fd-schritte h3 { margin-top: 10px; font-family: var(--font-head); font-size: 17px; line-height: 1.3; }
+.fd-schritte p { margin-top: 8px; font-size: 13px; line-height: 1.45; color: var(--muted); padding-right: 14px; }
+
+/* Zahlen */
+.zahlen { background: var(--bg-dark); padding: 64px var(--pad-x) 34px; color: #fff; }
+.zahlen__oben { display: flex; justify-content: space-between; gap: 40px; }
+.zahlen .um-h2 { margin-top: 8px; color: #fff; }
+.km { margin-top: 10px; font-family: var(--font-head); font-weight: 700; font-size: 74px; line-height: 1.27; }
+.km small { font-size: 30px; color: #ff8a96; }
+.vergleich { margin-top: 4px; font-size: 17px; line-height: 1.6; color: #b9c4d2; }
+.vergleich b { color: #fff; }
+.mini-stats { margin-top: 18px; display: flex; gap: 40px; }
+.mini-stats div { border-left: 3px solid var(--accent); padding-left: 14px; }
+.mini-stats b { display: block; font-family: var(--font-head); font-size: 28px; }
+.mini-stats span { font-size: 13px; color: #b9c4d2; }
+.mond {
+  width: 605px;
+  margin-top: 46px;
+  padding: 18px 22px 22px;
+  background: #132132;
+  border: 1px solid #24364b;
+  border-radius: 16px;
+  align-self: flex-start;
+}
+.reise + .reise { margin-top: 14px; }
+.reise__kopf { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+.reise__kopf b { color: #fff; }
+.reise__bahn { position: relative; height: 28px; margin-top: 6px; }
+.reise__bahn::before { content: ""; position: absolute; left: 14px; right: 14px; top: 13px; border-top: 2px dashed #3a4e6a; }
+.reise__fill { position: absolute; left: 14px; top: 12px; height: 4px; background: #c8192b; }
+.erde, .mondkugel {
+  position: absolute;
+  top: 0;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+.erde { left: 0; background: radial-gradient(circle at 35% 35%, #5ba4e6, #1e5a9a); font-size: 9px; color: #fff; }
+.mondkugel { right: 0; background: radial-gradient(circle at 35% 35%, #f2f2ee, #a9adb3); font-size: 12px; color: #0e1b2c; }
+.mond > p { margin-top: 18px; font-size: 13px; color: var(--muted); }
+.rekorde { margin-top: 26px; display: flex; justify-content: center; gap: 99px; }
+.rekord { width: 313px; height: 158px; display: flex; background: #fff; border-radius: 16px; overflow: hidden; color: #0e1b2c; }
+.rekord__info { flex: 1; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
+.rekord__info h3 { font-family: var(--font-mono); font-size: 14px; line-height: 1.5; letter-spacing: .12em; color: #c8192b; text-transform: uppercase; }
+.rekord .route { color: #0e1b2c; }
+.rekord .flieger { fill: #c8192b; }
+.rekord__orte { display: flex; gap: 40px; font-family: var(--font-mono); }
+.rekord__orte small { display: block; font-size: 10px; color: #8a94a3; }
+.rekord__orte b { font-size: 12px; }
+.rekord__stub {
+  width: 92px;
+  background: #c8192b;
+  border-left: 1px dashed #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: #fff;
+}
+.rekord__stub small { font-size: 10px; }
+.rekord__stub b { font-size: 20px; }
+
+/* Lieblingsdestinationen */
+.favoriten { padding: 70px var(--pad-x) 120px; }
+.fav-karten { margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+.fav-karte { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+.fav-karte > img { width: 100%; height: 332px; object-fit: cover; }
+.fav-bilder { display: grid; grid-template-columns: 326fr 260fr; grid-template-rows: 164px 164px; gap: 4px; height: 332px; }
+.fav-bilder img { width: 100%; height: 100%; object-fit: cover; }
+.fav-bilder img:first-child { grid-row: 1 / 3; }
+.fav-karte__text { padding: 24px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.fav-badge { padding: 2px 10px; border-radius: 10px; background: var(--accent); color: #fff; font-family: var(--font-mono); font-weight: 700; font-size: 11px; }
+.fav-karte h3 { font-family: var(--font-head); font-size: 26px; }
+.fav-karte p { font-size: 15px; line-height: 1.6; color: var(--muted); }
+
+/* Ehrliche Seite */
+.ehrlich { background: var(--tipp); padding: 90px var(--pad-x); }
+.ehrlich .um-label { color: #8a6a35; }
+html[data-theme="dark"] .ehrlich .um-label { color: var(--gold); }
+.ehrlich .um-h2 { margin-top: 10px; }
+.ehrlich .um-intro { margin-top: 18px; max-width: 651px; }
+.ehrlich-karten { margin-top: 26px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 21px; }
+.ehrlich-karte { padding: 22px; display: flex; flex-direction: column; gap: 14px; background: var(--bg-surface); border: 1px solid var(--border); border-radius: 14px; }
+.ehrlich-karte img { width: 44px; height: 44px; }
+.ehrlich-karte h3 { font-family: var(--font-head); font-size: 19px; }
+.ehrlich-karte p { margin-top: -7px; font-size: 14px; line-height: 1.3; color: var(--muted); }
+
+/* Mein Weg */
+.weg { background: var(--bg-dark); padding: 90px var(--pad-x) 90px; color: #fff; }
+.weg .um-h2 { margin-top: 10px; color: #fff; }
+.weg__schritte { margin-top: 36px; list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }
+.weg__schritte::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; border-top: 2px dashed #3a4e6a; }
+.weg__schritte li { position: relative; padding-top: 24px; }
+.weg__schritte li::before { content: ""; position: absolute; top: 0; left: 0; width: 13px; height: 13px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--bg-dark); }
+.weg__schritte img { width: 100%; height: 214px; object-fit: cover; border-radius: 10px; }
+.weg__schritte small { display: block; margin-top: 18px; font-family: var(--font-mono); font-weight: 700; font-size: 11px; color: #e3c58e; }
+.weg__schritte h3 { margin-top: 10px; font-family: var(--font-head); font-size: 18px; }
+.weg__schritte p { margin-top: 8px; font-size: 14px; line-height: 1.3; color: #b9c4d2; }
+
+/* Galerie */
+.galerie { padding: 120px var(--pad-x) 120px; }
+.galerie .um-h2 { margin-top: 10px; }
+.galerie .um-intro { margin-top: 10px; max-width: 709px; line-height: 1.3; }
+.galerie__spalten { margin-top: 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+.galerie__spalte { display: flex; flex-direction: column; gap: 16px; }
+.galerie__spalte img { width: 100%; object-fit: cover; border-radius: 12px; transition: transform .3s; }
+.galerie__spalte img:hover { transform: scale(1.02); }
+
+/* Zitat */
+.zitat { background: var(--accent); padding: 82px 20px; text-align: center; color: #fff; }
+.zitat blockquote { font-family: var(--font-head); font-weight: 700; font-size: 42px; line-height: 1.28; max-width: 735px; margin: 0 auto; }
+.zitat p { margin-top: 16px; font-family: var(--font-mono); font-weight: 700; font-size: 12px; color: #ffd2d7; }
+
+/* =========================================================
+   MOBILE (Figma-Frames "… Mobile", 402px breit)
+   ========================================================= */
+@media (max-width: 402px) {
+  .ueber-mich { --pad-x: 20px; }
+  .technik-hero .intro { font-size: 18px; }
+  :root { --pad-x: 20px; }
+
+  .nav { padding: 40px 20px; }
+  .nav__links { display: none; }
+  .menu-btn { display: block; position: absolute; right: 20px; top: 22px; }
+
+  .h1 { font-size: 28px; }
+  .h2, .um-h2 { font-size: 24px; }
+  .intro { font-size: 15px; }
+
+  .hero { flex-direction: column; align-items: stretch; gap: 32px; padding: 48px 20px; }
+  .hero__text { width: 100%; }
+  .section { padding: 56px 20px; }
+
+  .footer { flex-direction: column; align-items: flex-start; gap: 10px; }
+
+  /* Startseite */
+  .home-hero .hero__text { width: 100%; }
+  .b777 { font-size: 130px; }
+  .home-hero__img { width: 100%; height: 300px; border-radius: 16px; }
+  .steckbrief-wrap { flex-direction: column; align-items: stretch; gap: 32px; }
+  .steckbrief-head { width: 100%; }
+  .steckbrief-head .tipp { width: 100%; }
+  .steckbrief { grid-template-columns: 1fr; height: auto; gap: 18px; padding: 20px; }
+  .steckbrief dt { font-size: 13px; height: auto; }
+  .steckbrief dd { font-size: 18px; height: auto; padding-right: 28px; }
+  .entdecken { flex-direction: column; align-items: flex-start; gap: 20px; padding: 48px 20px; }
+  .entdecken__btns { gap: 12px; }
+
+  /* Kabine */
+  .sitzplan-section { gap: 32px; padding: 48px 20px; }
+  .klassen { padding: 0 20px; }
+  .klassen__box { padding: 6px 20px; }
+  .klasse { flex-direction: column; align-items: flex-start; gap: 8px; padding: 22px 0; }
+  .klasse__name { width: auto; }
+  .sitzplan { width: 100%; border-radius: 5px; }
+  .tipp { align-items: flex-start; }
+
+  /* Technik */
+  .hotspot { box-shadow: 0 0 0 1.5px var(--accent); }
+  /* Flugzeug auf dem Handy: Werte aus dem Figma-Frame "03-Technik Mobile" (402 × 433) */
+  .flugzeug { aspect-ratio: 402 / 433; }
+  .flugzeug__bild { left: 11px; top: 5px; width: 368px; }
+  .flugzeug__lineal { left: 366px; top: 14px; width: 25px; }
+  /* !important, weil die Desktop-Position direkt im HTML (style="left:…") steht */
+  .hotspot[data-popup="popup-1"], .hotspot[data-popup="popup-2"], .hotspot[data-popup="popup-4"],
+  .hotspot[data-popup="popup-7"], .hotspot[data-popup="popup-8"] { left: 47.76% !important; }
+  .hotspot[data-popup="popup-3"] { left: 60.95% !important; }
+  .hotspot[data-popup="popup-5"] { left: 59.45% !important; }
+  .hotspot[data-popup="popup-6"] { left: 7.46% !important; }
+  .popup {
+    position: fixed;
+    left: 50% !important; top: 50% !important;
+    transform: translate(-50%, -50%);
+    width: calc(100% - 30px);
+    max-width: 360px;
+    max-height: calc(100% - 40px);
+    overflow: auto;
+    z-index: 96;
+  }
+  .gewicht { padding: 48px 20px 24px; }
+  .balken { height: 21px; border-radius: 4px; }
+  .balken div { font-size: 9px; padding: 0 3px; border-right-width: 1px; }
+  .balken__landung { font-size: 6px; top: -10px; }
+  .zahlenstrahl { font-size: 6px; height: 10px; }
+  .gewichtkarten { grid-template-columns: 1fr; padding: 0 20px; }
+  .gewichtkarte { min-height: 0; }
+  .gewichtkarte strong { font-size: 24px; }
+  .gewichtkarte p { font-size: 15px; }
+  .grenzwerte { padding: 48px 20px; }
+  .grenzwert { margin: 0 20px; }
+  .grenzwert strong { font-size: 22px; }
+  .grenzwerte .tipp { padding: 16px 20px; justify-content: flex-start; }
+  .leistung { padding: 48px 20px; }
+  .leistung .h1 { margin-bottom: 59px; }
+  .kennzahlen { flex-direction: column; padding: 0 20px; }
+  .kennzahl strong { font-size: 22px; }
+
+  /* Destinationen */
+  .karten-section { padding: 48px 20px; }
+  .boardkarten { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .boardkarte { flex-direction: column; height: auto; }
+  .boardkarte__info { padding: 14px; gap: 6px; white-space: normal; }
+  .boardkarte__flug { font-size: 12px; }
+  .route { font-size: 20px; gap: 6px; }
+  .flieger { width: 16px; height: 17px; }
+  .boardkarte__seat { width: 100%; height: 34px; padding: 6px 10px; border-left: 0; border-top: 2px dashed #fff; }
+  .weltkarte img { width: 100%; border-radius: 6px; }
+  .crew-tipps { flex-direction: column; padding: 48px 20px; gap: 24px; }
+  .crew-tipps .tipp { width: 100%; }
+
+  /* Kontakt */
+  .kontakt-hero { min-height: 0; }
+  .kontakt-bild { width: 100%; height: 260px; }
+
+  /* Impressum */
+  .impressum-hero { padding: 48px 20px 0; height: 110px; }
+
+  /* Über mich */
+  .um-hero { flex-direction: column; align-items: stretch; padding: 48px 20px; gap: 32px; }
+  .um-hero__text { width: 100%; }
+  .um-hero h1 { font-size: 28px; line-height: 1.3; }
+  .um-hero__btns { gap: 30px; }
+  .mini-stats { gap: 60px; justify-content: center; width: 100%; }
+  .portrait { width: 100%; height: auto; aspect-ratio: 350 / 420; }
+  .portrait__bild { width: 94%; height: 94%; }
+  .pass { left: 0; }
+  .stats { margin-top: 48px; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .stat { height: 168px; padding: 14px 16px; }
+  .story { flex-direction: column; padding: 80px 20px 50px; }
+  .story__text { width: 100%; }
+  .um-tipp { flex-direction: column-reverse; align-items: flex-start; }
+  .story__bilder { flex-direction: column; gap: 20px; }
+  .story__bilder img, .story__bilder img:last-child { width: 100%; height: 454px; margin-top: 0; }
+  .flightday { padding: 50px 20px; }
+  .fd-karte { padding: 20px 16px; }
+  .fd-schritte { grid-template-columns: 1fr 1fr; row-gap: 30px; }
+  .zahlen { padding: 50px 20px; }
+  .km { font-size: 34px; }
+  .km small { font-size: 34px; color: #fff; }
+  .zahlen__oben { flex-direction: column; }
+  .mond { width: 100%; margin-top: 0; padding: 14px; }
+  .rekorde { flex-direction: column; align-items: center; gap: 20px; }
+  .rekord { width: 100%; max-width: 313px; }
+  .favoriten { padding: 50px 20px; }
+  .fav-karten { grid-template-columns: 1fr; }
+  .fav-karte > img, .fav-bilder { height: 220px; }
+  .fav-bilder { grid-template-rows: 1fr 1fr; }
+  .ehrlich { padding: 50px 20px; }
+  .ehrlich-karten { grid-template-columns: 1fr; }
+  .weg { padding: 50px 20px; }
+  .weg__schritte { grid-template-columns: 1fr; gap: 30px; }
+  .weg__schritte::before { display: none; }
+  .galerie { padding: 50px 20px; }
+  .galerie__spalten { grid-template-columns: 1fr; }
+  .zitat { padding: 60px 20px; }
+  .zitat blockquote { font-size: 26px; }
+}

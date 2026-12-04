@@ -1,0 +1,17 @@
+<svg width="52" height="28" viewBox="0 0 52 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="Toggle-Light">
+    <rect id="Track" x="0.5" y="0.5" width="51" height="27" rx="13.5" fill="#E5E7EB" stroke="#D1D5DB"/>
+    <circle id="Knob" cx="14" cy="14" r="11" fill="#FFFFFF"/>
+    <g id="Sun" stroke="#C1272D" stroke-width="1.5" stroke-linecap="round">
+      <circle cx="14" cy="14" r="3.5" fill="#C1272D" stroke="none"/>
+      <line x1="19.5" y1="14" x2="21.5" y2="14"/>
+      <line x1="8.5" y1="14" x2="6.5" y2="14"/>
+      <line x1="14" y1="19.5" x2="14" y2="21.5"/>
+      <line x1="14" y1="8.5" x2="14" y2="6.5"/>
+      <line x1="17.9" y1="17.9" x2="19.3" y2="19.3"/>
+      <line x1="10.1" y1="10.1" x2="8.7" y2="8.7"/>
+      <line x1="17.9" y1="10.1" x2="19.3" y2="8.7"/>
+      <line x1="10.1" y1="17.9" x2="8.7" y2="19.3"/>
+    </g>
+  </g>
+</svg>

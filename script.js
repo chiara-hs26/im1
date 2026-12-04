@@ -55,9 +55,10 @@ document.addEventListener("DOMContentLoaded", function () {
             geschichte.classList.add("offen");
             overlay.classList.add("offen");
         });
+    }
         /* ---------- 6. Rote Punkte am Flugzeug (Technik-Seite) ---------- */
         var flugzeug = document.querySelector(".flugzeug");
-        var istMobile = function () { return window.innerWidth <= 900; };
+        var istMobile = function () { return window.innerWidth <= 402; };
 
         function popupZeigen(punkt) {
             var popup = document.getElementById(punkt.dataset.popup);
@@ -103,8 +104,5 @@ document.addEventListener("DOMContentLoaded", function () {
                 if (!istMobile()) allesSchliessen();
             });
         }
-    });
-    }
 
 });
-

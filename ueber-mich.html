@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial scale=1.0">
-    <title>Start · B777 Crew Notes</title>
-    */ Schriften aus Figma: Space Grotesk, Inter, JetBrains Mono/*
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über mich · B777 Crew Notes</title>
+    <!-- Schriften aus Figma: Space Grotesk, Inter, JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" herf="css/style.css">
-    <script src="js/script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
 </head>
 
     <!------Navigation-------->
@@ -60,7 +60,318 @@
     </div>
 </div>
 
-<main>
+<main class="ueber-mich">
+    <!-- Flugzeug-Icon (wird unten mehrmals mit <use> wiederverwendet) -->
+    <svg style="display:none">
+      <symbol id="flieger" viewBox="0 0 13 14"><path d="M11.6435 8.97184C12.0881 9.11097 12.54 8.77884 12.54 8.31298C12.54 8.0751 12.4175 7.85397 12.2159 7.72777L9.9 6.27841C8.25755 5.25049 7.26 3.4494 7.26 1.51181V0.991327C7.26 0.728411 7.1557 0.476263 6.97004 0.290353C6.78438 0.104443 6.53256 0 6.27 0C6.00744 0 5.75563 0.104443 5.56996 0.290353C5.3843 0.476263 5.28 0.728411 5.28 0.991327V1.51181C5.28 3.4494 4.28245 5.25049 2.64 6.27841L0.324121 7.72777C0.122472 7.85397 0 8.0751 0 8.31298C0 8.77884 0.451937 9.11097 0.896538 8.97184L2.74262 8.39417C4.00093 8.00042 5.28 8.94041 5.28 10.2589V10.4096C5.28 10.9293 5.03552 11.4186 4.62 11.7307L4.1769 12.0635C4.04035 12.166 3.96 12.3268 3.96 12.4976C3.96 12.8584 4.30541 13.1189 4.6523 13.0196L5.8601 12.6741C6.12799 12.5974 6.41201 12.5974 6.6799 12.6741L7.88771 13.0196C8.23459 13.1189 8.58 12.8584 8.58 12.4976C8.58 12.3268 8.49965 12.166 8.3631 12.0635L7.92 11.7307C7.50449 11.4187 7.26 10.9293 7.26 10.4096V10.2589C7.26 8.94041 8.53907 8.00042 9.79738 8.39417L11.6435 8.97184Z"/></symbol>
+    </svg>
+
+    <!-- ===== HERO ===== -->
+    <section class="um-hero">
+      <div class="um-hero__text">
+        <p class="um-label">Über mich · Flugbegleiterin bei SWISS</p>
+        <h1>Hallo, ich bin Chiara.<br><span>Mein Büro fliegt auf<br>11’000 Metern.</span></h1>
+        <p>Seit drei Jahren arbeite ich als Flugbegleiterin bei SWISS. 324 Landungen, viele neue Gesichter und Kulturen später erzähle ich hier, was ich erlebt und gelernt habe.</p>
+        <div class="um-hero__btns">
+          <a href="#zahlen" class="btn btn--primary">Meine Zahlen</a>
+          <a href="#galerie" class="btn btn--ghost">Zur Galerie</a>
+        </div>
+      </div>
+
+      <div class="portrait">
+        <div class="portrait__bild"><img src="img/portrait-uniform.jpg" alt="Chiara in SWISS-Uniform"></div>
+        <div class="pass">
+          <div class="pass__info">
+            <p class="pass__route">ZRH <svg viewBox="0 0 13 14"><use href="#flieger"/></svg> WORLD</p>
+            <div class="pass__spalten">
+              <p><small>Crew seit</small><b>10/2023</b></p>
+              <p><small>Flieger</small><b>B777</b></p>
+            </div>
+          </div>
+          <div class="pass__abriss"><small>Gate</small><b>06</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats">
+      <div class="stat"><b>3 <small>Jahre</small></b><span>bei SWISS in der Kabine</span></div>
+      <div class="stat"><b>324</b><span>Landungen</span></div>
+      <div class="stat"><b>1 620 <small>h</small></b><span>Flugzeit bisher</span></div>
+      <div class="stat"><b>5</b><span>Kontinente</span></div>
+    </section>
+
+    <!-- ===== MEINE GESCHICHTE ===== -->
+    <section class="story">
+      <div class="story__text">
+        <p class="um-label">Meine Geschichte</p>
+        <h2 class="um-h2">Kein Tag wie der andere</h2>
+        <p class="story__lead">Der Beruf als Flugbegleiterin ist wie kein anderer. Du weisst nie, was dich heute erwartet.</p>
+        <p class="um-intro">Die Routineaufgaben sind immer dieselben, und trotzdem läuft jeder Flug anders ab. Am Morgen Briefing in Zürich, am Abend Times Square, zwei Tage später wieder zu Hause.</p>
+        <p class="um-intro">Auf jeder Rotation lerne ich neue Menschen kennen, und manchmal begegnet man sich Monate später wieder. Neue Kulturen erlebe ich schon an Bord bei unseren Passagieren. An der Destination kann ich sie dann vertiefen.</p>
+
+        <div class="um-tipp">
+          <span>Crew-Tipp</span>
+          <p>Das Wichtigste im Gepäck: Wärmeflasche, Kuschelsocken und eine Hoodie. Alles was die Pause gemütlich macht.</p>
+        </div>
+
+        <div class="sprachen">
+          <p class="um-label">Meine Sprachen an Bord</p>
+          <ul>
+            <li><i>DE</i>Deutsch</li>
+            <li><i>EN</i>Englisch</li>
+            <li><i>PT</i>Portugiesisch</li>
+            <li class="wenig"><i>ES</i>ein bisschen Spanisch</li>
+            <li class="wenig"><i>FR</i>Französisch aus der Schulzeit</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="story__bilder">
+        <img src="img/crew-777.jpg" alt="Crew vor der Boeing 777">
+        <img src="img/vorfeld-regen.jpg" alt="Chiara auf dem Vorfeld im Regen">
+      </div>
+    </section>
+
+    <!-- ===== EIN ARBEITSTAG ===== -->
+    <section class="flightday">
+      <p class="um-label">Ein Arbeitstag</p>
+      <h2 class="um-h2">Ein Tag auf meiner Lieblingsroute: ZRH → JFK</h2>
+      <p class="um-intro">Zehnmal bin ich schon nach New York geflogen. So läuft so ein Tag ungefähr ab, vom Briefing bis zum Layover.</p>
+
+      <div class="fd-karte">
+        <div class="fd-route">
+          ZRH <i></i><svg viewBox="0 0 13 14"><use href="#flieger"/></svg><i></i> JFK
+        </div>
+        <ol class="fd-schritte">
+          <li>
+            <small>−1:30</small>
+            <h3>Briefing</h3>
+            <p>Die Crew lernt sich kennen, Positionen werden verteilt, Sicherheitsfragen beantwortet.</p>
+          </li>
+          <li>
+            <small>−0:45</small>
+            <h3>Check &amp; Boarding</h3>
+            <p>Notfallausrüstung prüfen, kontrol-lieren das alles für den Service geladen wurde und die Gäste begrüssen.</p>
+          </li>
+          <li>
+            <small>+0:30</small>
+            <h3>Erster Service</h3>
+            <p>Essen, Getränke und viele kleine Wünsche. Jetzt zählt jede Minute.</p>
+          </li>
+          <li>
+            <small>+3:30</small>
+            <h3>Crew-Rest</h3>
+            <p>Ab einem Flug der länger als acht Stunden dauert, haben wir zwischen den Servicen eine Pause.</p>
+          </li>
+          <li>
+            <small>+6:30</small>
+            <h3>Zweiter Service</h3>
+            <p>Zwei Stunden vor der Landung gibt es nochmals Essen und Getränke.</p>
+          </li>
+          <li>
+            <small>+8:30</small>
+            <h3>Landung</h3>
+            <p>Kabine sichern, anschnallen, Landung in New York.</p>
+          </li>
+          <li>
+            <small>Layover</small>
+            <h3>Ab in die Stadt</h3>
+            <p>Kurz ins Hotel, dann raus zum Central Park, shoppen in SoHo, vorallem in Trader Joes.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== DREI JAHRE IN ZAHLEN ===== -->
+    <section class="zahlen" id="zahlen">
+      <div class="zahlen__oben">
+        <div>
+          <p class="um-label um-label--gold">Drei Jahre in Zahlen</p>
+          <h2 class="um-h2">So weit bin ich schon geflogen</h2>
+          <p class="km">1’179’253 <small>km</small></p>
+          <p class="vergleich">Das sind <b>1,5-mal zum Mond und zurück</b> oder<br><b>mehr als 29-mal um die Erde.</b></p>
+          <div class="mini-stats">
+            <div><b>324</b><span>Landungen</span></div>
+            <div><b>1’620 h</b><span>in der Luft</span></div>
+          </div>
+        </div>
+
+        <div class="mond">
+          <div class="reise">
+            <p class="reise__kopf"><span>ERDE → MOND → ERDE · 1. REISE</span><b>768 800 km</b></p>
+            <div class="reise__bahn">
+              <span class="reise__fill" style="right: 14px"></span>
+              <span class="erde">ZRH</span>
+              <span class="mondkugel">☾</span>
+            </div>
+          </div>
+          <div class="reise">
+            <p class="reise__kopf"><span>2. REISE</span><b>+ 410 453 km</b></p>
+            <div class="reise__bahn">
+              <span class="reise__fill" style="width: 50%"></span>
+              <span class="erde">ZRH</span>
+              <span class="mondkugel">☾</span>
+            </div>
+          </div>
+          <p>Die zweite Reise ist schon über die Hälfte geschafft.</p>
+        </div>
+      </div>
+
+      <div class="rekorde">
+        <div class="rekord">
+          <div class="rekord__info">
+            <h3>Meistgeflogen</h3>
+            <p class="route">ZRH <svg class="flieger"><use href="#flieger"/></svg> JFK</p>
+            <div class="rekord__orte">
+              <p><small>Von</small><b>Zürich</b></p>
+              <p><small>Nach</small><b>New York</b></p>
+            </div>
+          </div>
+          <div class="rekord__stub"><small>Flüge</small><b>10x</b></div>
+        </div>
+        <div class="rekord">
+          <div class="rekord__info">
+            <h3>Längster Flug</h3>
+            <p class="route">NRT <svg class="flieger"><use href="#flieger"/></svg> ZRH</p>
+            <div class="rekord__orte">
+              <p><small>Von</small><b>Tokio</b></p>
+              <p><small>Nach</small><b>Zürich</b></p>
+            </div>
+          </div>
+          <div class="rekord__stub"><small>Dauer</small><b>14h 33</b></div>
+        </div>
+        <div class="rekord">
+          <div class="rekord__info">
+            <h3>Kürzester Flug</h3>
+            <p class="route">STR <svg class="flieger"><use href="#flieger"/></svg> ZRH</p>
+            <div class="rekord__orte">
+              <p><small>Von</small><b>Stuttgart</b></p>
+              <p><small>Nach</small><b>Zürich</b></p>
+            </div>
+          </div>
+          <div class="rekord__stub"><small>Dauer</small><b>33 min</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LIEBLINGSDESTINATIONEN ===== -->
+    <section class="favoriten">
+      <p class="um-label">Lieblingsdestinationen</p>
+      <div class="fav-karten">
+        <article class="fav-karte">
+          <img src="img/new-york-times-square.jpg" alt="Chiara am Times Square in New York">
+          <div class="fav-karte__text">
+            <span class="fav-badge">JFK</span>
+            <h3>New York</h3>
+            <p>Zehnmal schon und nie langweilig. Times Square bei Nacht, die Brücken, der Oculus, SoHo und Central Park. Jeder Layover fühlt sich an wie ein kleiner Film. Ich habe meine Routine dort und mache auch jedesmal was anderes.</p>
+          </div>
+        </article>
+        <article class="fav-karte">
+          <div class="fav-bilder">
+            <img src="img/hongkong-goldfische.jpg" alt="Goldfisch-Markt in Hongkong">
+            <img src="img/hongkong-essen.jpg" alt="Essen in Hongkong">
+            <img src="img/hongkong-nacht.jpg" alt="Crew-Abend in Hongkong">
+          </div>
+          <div class="fav-karte__text">
+            <span class="fav-badge">HKG</span>
+            <h3>Hongkong</h3>
+            <p>Hier stimmen Day- und Nightlife. Tagsüber erkunde ich die Stadt, gehe wandern oder esse mich durch die Restaurants. Abends geht es mit der Crew in den Ausgang. Und allein das Essen ist schon die Reise wert.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== DIE EHRLICHE SEITE ===== -->
+    <section class="ehrlich">
+      <p class="um-label">Die ehrliche Seite</p>
+      <h2 class="um-h2">Was man auf Instagram nicht sieht</h2>
+      <p class="um-intro">Ich liebe meinen Job. Aber er verlangt auch viel, und das gehört genauso zur Geschichte.</p>
+      <div class="ehrlich-karten">
+        <div class="ehrlich-karte">
+          <img src="img/icon-schlaf.svg" alt="">
+          <h3>Der Kampf mit dem Schlaf</h3>
+          <p>Mal schläfst du zu viel, mal viel zu wenig. Zeitzonen, Nachtflüge und frühe Pick-ups bringen jeden Rhythmus durcheinander.</p>
+        </div>
+        <div class="ehrlich-karte">
+          <img src="img/icon-neues.svg" alt="">
+          <h3>Süchtig nach Neuem</h3>
+          <p>Die Arbeit macht süchtig: nach Adrenalin, nach neuen Städten, nach dem nächsten Abflug. Genau das hält mich in der Luft.</p>
+        </div>
+        <div class="ehrlich-karte">
+          <img src="img/icon-energie.svg" alt="">
+          <h3>Energie, Familie und Freunde</h3>
+          <p>Der Job zehrt an den Kräften. Trotzdem gilt es, eine gute Balance zu finden und die Menschen zu Hause nicht zu vergessen.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MEIN WEG ===== -->
+    <section class="weg">
+      <p class="um-label um-label--gold">Mein Weg</p>
+      <h2 class="um-h2">Von der Ausbildung bis zur Triple Seven</h2>
+      <ol class="weg__schritte">
+        <li>
+          <img src="img/timeline-ditching.jpg" alt="Notwasserungs-Training im Becken">
+          <small>OKT 2023 · START</small>
+          <h3>Ditching &amp; Feuer</h3>
+          <p>Notwasserung im Becken, Brände löschen, Erste Hilfe. Sicherheit kommt vor dem Service.</p>
+        </li>
+        <li>
+          <img src="img/timeline-heckflossen.jpg" alt="SWISS-Heckflossen">
+          <small>NACH DER SCHULUNG</small>
+          <h3>Endlich in der Luft</h3>
+          <p>Die erste Uniform, die erste Crew, das erste Kribbeln.</p>
+        </li>
+        <li>
+          <img src="img/timeline-crew-777.jpg" alt="Crew vor der Boeing 777">
+          <small>OKT 2024 · UMSCHULUNG</small>
+          <h3>Hallo, B777!</h3>
+          <p>Umschulung auf die Triple Seven. Seitdem mein Lieblingsflieger.</p>
+        </li>
+        <li>
+          <img src="img/timeline-nordlicht.jpg" alt="Nordlicht aus dem Cockpit">
+          <small>2026 · HEUTE</small>
+          <h3>Immer noch verliebt</h3>
+          <p>Nordlicht aus dem Cockpit: dafür lohnt sich jede Nachtschicht.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== BILDERGALERIE ===== -->
+    <section class="galerie" id="galerie">
+      <p class="um-label">Bildergalerie</p>
+      <h2 class="um-h2">Momente aus drei Jahren</h2>
+      <p class="um-intro">Crews, Cockpits, Städte und Begegnungen. Scroll dich durch die Galerie und entdecke die Welte einer Flugbegleiterin.</p>
+      <div class="galerie__spalten">
+        <div class="galerie__spalte">
+          <img src="img/galerie-golden-gate.jpg" alt="Golden Gate Bridge" style="aspect-ratio: 389 / 259" loading="lazy">
+          <img src="img/galerie-crew-selfie-triebwerk.jpg" alt="Crew-Selfie vor dem Triebwerk" style="aspect-ratio: 389 / 292" loading="lazy">
+          <img src="img/galerie-muay-thai.jpg" alt="Muay-Thai-Kampf" style="aspect-ratio: 389 / 695" loading="lazy">
+          <img src="img/galerie-cockpit-spass.jpg" alt="Spass im Cockpit" style="aspect-ratio: 389 / 218" loading="lazy">
+          <img src="img/galerie-bruecke.jpg" alt="Brücke in New York" style="aspect-ratio: 389 / 695" loading="lazy">
+        </div>
+        <div class="galerie__spalte">
+          <img src="img/galerie-tempel-fluss.jpg" alt="Tempel am Fluss in Bangkok" style="aspect-ratio: 389 / 695" loading="lazy">
+          <img src="img/galerie-cockpit-nacht.jpg" alt="Cockpit bei Nacht" style="aspect-ratio: 389 / 520" loading="lazy">
+          <img src="img/galerie-ballone.jpg" alt="Heissluftballone" style="aspect-ratio: 389 / 520" loading="lazy">
+          <img src="img/galerie-lichter-nacht.jpg" alt="Lichter einer Stadt bei Nacht" style="aspect-ratio: 389 / 520" loading="lazy">
+        </div>
+        <div class="galerie__spalte">
+          <img src="img/galerie-edgewalk.jpg" alt="Edgewalk in Toronto" style="aspect-ratio: 389 / 218" loading="lazy">
+          <img src="img/galerie-loewen.jpg" alt="Löwen in Südafrika" style="aspect-ratio: 389 / 520" loading="lazy">
+          <img src="img/galerie-chicago.jpg" alt="Chicago" style="aspect-ratio: 389 / 520" loading="lazy">
+          <img src="img/galerie-spiegel-selfie.jpg" alt="Crew-Selfie im Spiegel" style="aspect-ratio: 389 / 695" loading="lazy">
+          <img src="img/galerie-new-york-strasse.jpg" alt="Strasse in New York" style="aspect-ratio: 389 / 520" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ZITAT ===== -->
+    <section class="zitat">
+      <blockquote>«Jeder Flug beginnt mit Fremden und endet mit einer Crew.»</blockquote>
+      <p>MEIN MOTTO SEIT DEM ERSTEN TAG</p>
+    </section>
 
 </main>
 <!-- ===== FOOTER ===== -->
