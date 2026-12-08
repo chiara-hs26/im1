@@ -370,6 +370,16 @@ html[data-theme="dark"] .flugzeug__bild { filter: brightness(.9); }
 .hotspot::before { content: ""; position: absolute; inset: -12px; border-radius: 50%; } /* größere Klickfläche */
 .hotspot:hover, .hotspot.aktiv { background: #0e1b2c; }
 
+/* Position der roten Punkte (Desktop) */
+.hotspot[data-popup="popup-1"] { left: 46.96%; top: 6.875%; }
+.hotspot[data-popup="popup-2"] { left: 46.96%; top: 23.125%; }
+.hotspot[data-popup="popup-3"] { left: 59.79%; top: 45.625%; }
+.hotspot[data-popup="popup-4"] { left: 46.96%; top: 51.25%; }
+.hotspot[data-popup="popup-5"] { left: 58.47%; top: 58.75%; }
+.hotspot[data-popup="popup-6"] { left: 7.28%; top: 68.125%; }
+.hotspot[data-popup="popup-7"] { left: 46.96%; top: 80.625%; }
+.hotspot[data-popup="popup-8"] { left: 46.96%; top: 89.375%; }
+
 /* Info-Popups */
 .popup {
     position: absolute;
@@ -879,8 +889,8 @@ html[data-theme="dark"] .ehrlich .um-label { color: var(--gold); }
 /* =========================================================
    MOBILE (Figma-Frames "… Mobile", 402px breit)
    ========================================================= */
-@media (max-width: 402px) {
-  .ueber-mich { --pad-x: 20px; }
+@media (max-width: 700px) {
+    .ueber-mich { --pad-x: 20px; }
   .technik-hero .intro { font-size: 18px; }
   :root { --pad-x: 20px; }
 
@@ -924,16 +934,18 @@ html[data-theme="dark"] .ehrlich .um-label { color: var(--gold); }
   .hotspot { box-shadow: 0 0 0 1.5px var(--accent); }
   /* Flugzeug auf dem Handy: Werte aus dem Figma-Frame "03-Technik Mobile" (402 × 433) */
   .flugzeug { aspect-ratio: 402 / 433; }
-  .flugzeug__bild { left: 11px; top: 5px; width: 368px; }
-  .flugzeug__lineal { left: 366px; top: 14px; width: 25px; }
-  /* !important, weil die Desktop-Position direkt im HTML (style="left:…") steht */
-  .hotspot[data-popup="popup-1"], .hotspot[data-popup="popup-2"], .hotspot[data-popup="popup-4"],
-  .hotspot[data-popup="popup-7"], .hotspot[data-popup="popup-8"] { left: 47.76% !important; }
-  .hotspot[data-popup="popup-3"] { left: 60.95% !important; }
-  .hotspot[data-popup="popup-5"] { left: 59.45% !important; }
-  .hotspot[data-popup="popup-6"] { left: 7.46% !important; }
-  .popup {
-    position: fixed;
+    .flugzeug__bild   { left: 2.74%;  top: 1.15%; width: 91.54%; }
+    .flugzeug__lineal { left: 91.04%; top: 3.23%; width: 6.22%; }
+
+    /* Position der roten Punkte (Handy) */
+    .hotspot[data-popup="popup-1"], .hotspot[data-popup="popup-2"], .hotspot[data-popup="popup-4"],
+    .hotspot[data-popup="popup-7"], .hotspot[data-popup="popup-8"] { left: 47.76%; }
+    .hotspot[data-popup="popup-3"] { left: 60.95%; }
+    .hotspot[data-popup="popup-5"] { left: 59.45%; }
+    .hotspot[data-popup="popup-6"] { left: 7.46%; }
+    .popup {
+        position: fixed;
+
     left: 50% !important; top: 50% !important;
     transform: translate(-50%, -50%);
     width: calc(100% - 30px);
@@ -986,8 +998,8 @@ html[data-theme="dark"] .ehrlich .um-label { color: var(--gold); }
   .um-hero h1 { font-size: 28px; line-height: 1.3; }
   .um-hero__btns { gap: 30px; }
   .mini-stats { gap: 60px; justify-content: center; width: 100%; }
-  .portrait { width: 100%; height: auto; aspect-ratio: 350 / 420; }
-  .portrait__bild { width: 94%; height: 94%; }
+    .portrait { width: 100%; max-width: 400px; height: auto; aspect-ratio: 350 / 420; }
+    .portrait__bild { width: 94%; height: 94%; }
   .pass { left: 0; }
   .stats { margin-top: 48px; grid-template-columns: 1fr 1fr; gap: 10px; }
   .stat { height: 168px; padding: 14px 16px; }

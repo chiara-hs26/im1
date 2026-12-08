@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
         /* ---------- 6. Rote Punkte am Flugzeug (Technik-Seite) ---------- */
         var flugzeug = document.querySelector(".flugzeug");
-        var istMobile = function () { return window.innerWidth <= 402; };
+        var istMobile = function () { return window.innerWidth <= 700; };
 
         function popupZeigen(punkt) {
             var popup = document.getElementById(punkt.dataset.popup);
