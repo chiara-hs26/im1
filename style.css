@@ -37,7 +37,10 @@ html[data-theme="dark"] {
 /*------------2. Grundlagen -------*/
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
-html { scroll-behavior: smooth; }
+html {
+    scroll-behavior: smooth;
+    overscroll-behavior-y: none; /* kein Nachfedern am Seitenrand */
+}
 body {
     font-family: var(--font-text);
     color: var(--text);
@@ -533,7 +536,7 @@ html[data-theme="dark"] .flugzeug__bild { filter: brightness(.9); }
 DESTINATIONEN (destinationen.html)
 ========================================================= */
 .karten-section { padding: 96px 88px 56px; }
-.boardkarten { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1264px; }
+.boardkarten { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 1264px; margin: 0 auto; }
 .boardkarte {
     display: flex;
     height: 136px;

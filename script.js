@@ -104,5 +104,12 @@ document.addEventListener("DOMContentLoaded", function () {
                 if (!istMobile()) allesSchliessen();
             });
         }
+    // Klick ausserhalb: Popup schliesst
+    document.addEventListener("click", function (e) {
+        // Klick im Popup, auf einen roten Punkt oder im Geschichte-Fenster: nichts tun
+        if (e.target.closest(".popup, .hotspot, .geschichte")) return;
 
+        // Ist ein Popup offen? Dann schliessen
+        if (document.querySelector(".popup.offen")) allesSchliessen();
+    });
 });
